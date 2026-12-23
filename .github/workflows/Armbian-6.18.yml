@@ -61,7 +61,7 @@ jobs:
           #- xfce
           
     steps:
-      - uses: rmoyulong/armbian_build@6.18
+      - uses: poupou107/armbian_build@6.18
         with:
           armbian_token:    "${{ secrets.GH_PAT }}"  # GitHub token
           armbian_release:    "${{ matrix.RELEASE }}"                        # userspace
